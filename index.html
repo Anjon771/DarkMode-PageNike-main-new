@@ -1,51 +1,59 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="./css/styles.css" />
-    <script src="./js/scripts.js" defer></script>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css"
-    />
-  </head>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In The Dark | It is here somewhere</title>
+<meta name="description" content="A shoe shop page where you look for one black shoe with a torch as you scroll. The light switch was next to you.">
+<link rel="icon" href="img/torch.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">In The Dark</a>
+  <nav aria-label="Main"><a href="#make">Search</a><a href="#menu">Things</a><a href="#about">Cat</a><a href="#find">Switch</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="lit" aria-hidden="true"></div><div class="big"><img src="img/shoe.webp" alt="A black running shoe" width="820" height="330"></div><div class="nite" aria-hidden="true"><svg viewBox="0 0 120 40"><ellipse cx="34" cy="20" rx="13" ry="17" fill="#b7f34a"/><ellipse cx="86" cy="20" rx="13" ry="17" fill="#b7f34a"/><path d="M34 6V34M86 6V34" stroke="#101a3d" stroke-width="7"/></svg></div>
+  <h1><span><i>It is here</i></span> <span><i>somewhere</i></span></h1>
+  <div class="say"><p>One black shoe, and five things that help you find it before six in the morning.</p><a class="btn" href="#menu">Turn on a light</a></div>
+</div></section>
 
-  <body>
-    <header>
-      <h2>Light and Dark</h2>
-      <div>
-        <input type="checkbox" name="change-theme" id="change-theme" />
-        <label for="change-theme">
-          <i class="bi bi-sun"></i>
-          <i class="bi bi-moon"></i>
-        </label>
-      </div>
-    </header>
-    <main>
-      <div class="card">
-        <div class="card-image">
-          <span>Nike</span>
-          <img src="img/tenis.png" alt="Tênis Nike" />
-        </div>
-        <div class="card-details">
-          <h2>Tênis Nike</h2>
-          <p class="subtitle">Exelente para corridas</p>
-          <p class="description">
-            De acordo com a empresa, a missão da Nike é "trazer inspiração e
-            inovação para cada atleta do mundo". Para isso, por meio dos seus
-            produtos e serviços, a marca visa oferecer experiências positivas
-            para os atletas de hoje, enquanto busca desenvolver melhorias para
-            as próximas gerações.
-          </p>
-          <div class="price-container">
-            <span class="price">R$299,99</span>
-            <button class="btn">Comprar</button>
-          </div>
-        </div>
-      </div>
-    </main>
-  </body>
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="nc"><rect width="600" height="600" rx="40"/></clipPath><mask id="nm"><rect width="600" height="600" fill="#fff"/><circle id="ho" r="104" fill="#000"/></mask></defs><g clip-path="url(#nc)"><rect width="600" height="600" fill="#ffd84a"/><rect y="430" width="600" height="170" fill="#ff9f4a"/><rect x="60" y="60" width="150" height="190" rx="8" fill="#fff"/><path d="M76 76H194V234H76Z" fill="#4aa3ff"/><path d="M76 234V190L120 150L160 190L194 164V234Z" fill="#2f9e6a"/><rect x="262" y="250" width="200" height="190" rx="10" fill="#8a4f2c"/><path d="M262 312H462M262 374H462" stroke="#6b3a1e" stroke-width="8"/><g fill="#ffd84a"><circle cx="362" cy="282" r="9"/><circle cx="362" cy="344" r="9"/><circle cx="362" cy="406" r="9"/></g><g transform="translate(246 32) scale(.62)"><path d="M110 340Q90 210 150 180L142 100L186 132Q200 128 214 132L258 100L250 180Q310 210 290 340Z" fill="#2a2140"/><ellipse cx="176" cy="172" rx="14" ry="17" fill="#b7f34a"/><ellipse cx="224" cy="172" rx="14" ry="17" fill="#b7f34a"/><path d="M176 160V184M224 160V184" stroke="#101a3d" stroke-width="7"/><path d="M194 200H206L200 208Z" fill="#ff8fa8"/><path d="M290 330Q360 330 350 260" stroke="#2a2140" stroke-width="22" fill="none" stroke-linecap="round"/></g><image href="img/shoe.webp" x="312" y="462" width="250" height="104"/><g id="br"><g transform="translate(130 520) scale(0.62)"><path d="M-70-20L0-52L70-20V34L0 66L-70 34Z" fill="#4aa3ff"/><path d="M-70-20L0 12V66L-70 34Z" fill="#1f6fd0"/><g fill="#4aa3ff" stroke="#1f6fd0" stroke-width="4"><path d="M-46-30v8a18 9 0 0 0 36 0v-8z"/><ellipse cx="-28" cy="-30" rx="18" ry="9"/><path d="M10-30v8a18 9 0 0 0 36 0v-8z"/><ellipse cx="28" cy="-30" rx="18" ry="9"/></g></g></g><path d="M30 440Q70 420 76 470L70 510Q120 520 110 548Q60 560 30 530Z" fill="#fff" opacity="0"/><g transform="translate(520 210)"><rect x="-34" y="-46" width="68" height="92" rx="12" fill="#fff"/><rect x="-15" y="-26" width="30" height="52" rx="7" fill="#d8dcf2"/><rect id="sw" x="-11" y="2" width="22" height="20" rx="5" fill="#101a3d"/></g><rect id="dk" width="600" height="600" fill="#101a3d" mask="url(#nm)"/><g id="ey" fill="#b7f34a"><ellipse cx="355" cy="139" rx="8" ry="10"/><ellipse cx="385" cy="139" rx="8" ry="10"/></g><g id="ou"><path d="M446 40H580V112H480L456 138V112H446Z" fill="#fff"/><text x="513" y="90" text-anchor="middle" font-size="38" fill="#e8413c">Ow!</text></g></g></svg></div>
+  <div><h2>Ten to six</h2><ol id="steps">
+    <li><h3>A brick</h3><p>You found it with your foot.</p></li>
+    <li><h3>The cat</h3><p>It has been watching you the whole time.</p></li>
+    <li><h3>The shoe</h3><p>Black shoe, dark floor. Very well done.</p></li>
+    <li><h3>The switch</h3><p>It was next to your hand when you came in.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Things you can find</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">The cat knew</h2><p class="rise">The cat is called Monday. Monday saw you put the shoe there last night. Monday was sitting on it.</p><p class="rise">Monday did not want to be asked. Monday wanted breakfast.</p></div>
+  <div class="pic2 rise"><img src="img/cat.webp" alt="A dark cat with green eyes" width="451" height="422" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/torch.webp" alt="A small red torch" width="497" height="442" loading="lazy"></div>
+  <div><h2 class="rise">Why not turn on the light?</h2><p class="rise">Because somebody is asleep. They have been awake since the brick.</p><p class="rise"><a class="btn" href="#menu">Get a torch</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(35vw,560px)"><span style="--i:0">C</span><span style="--i:1">l</span><span style="--i:2">i</span><span style="--i:3">c</span><span style="--i:4">k</span></p><div class="wrap foot"><p>There. That was not so hard.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
